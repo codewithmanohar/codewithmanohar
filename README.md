@@ -3,7 +3,7 @@
 🚀 **Full Stack Web Developer | MERN & Next.js**  
 🎓 B.Tech CSE Student | Passionate about Web Development  
 
-🌐 **Portfolio:** [tech-manohar.vercel.app](https://tech-manohar.vercel.app)
+🌐 **Portfolio:** [Link](https://manoharkumar.in)
 
 ---
 
@@ -24,7 +24,7 @@ I enjoy crafting clean UIs and scalable backends using modern web technologies.
 
 ## 🌐 Connect With Me
 
-📧 Email: **mksahni2555@gmail.com**  
+📧 Email: **work.manohar001@gmail.com**  
 💼 LinkedIn: [manoharkumardev](https://www.linkedin.com/in/manoharkumardev/)  
 🐙 GitHub: [codewithmanohar](https://github.com/codewithmanohar)
 
